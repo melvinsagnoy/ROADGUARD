@@ -44,7 +44,7 @@ if (getRNMinorVersion() >= 75) {
   }
 }
 
-rootProject.name = 'ROADGUARDuser'
+rootProject.name = 'ROADGUARD_user'
 
 dependencyResolutionManagement {
   versionCatalogs {
